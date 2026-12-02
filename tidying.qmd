@@ -17,7 +17,7 @@ library(janitor)
 ```
 ## Phosphorus
 ```{r}
-phosphorus <- list.files(path = "~/Desktop/School/MS/Research/Phosphorus/Concentrations",
+phosphorus <- list.files(path = "Concentrations",
  pattern = "\\.csv$",
  full.names = TRUE) %>%
  lapply(read_csv) %>%
@@ -62,5 +62,5 @@ phosphorus <- list.files(path = "~/Desktop/School/MS/Research/Phosphorus/Concent
 # Data Export
 ```{r}
 #### Saving created CSV files ####
-write.csv(phosphorus, "~/Desktop/School/MS/Research/Thesis/Data/phosphorus.csv", row.names = FALSE)
+write.csv(phosphorus, "../Data Analysis/Data/phosphorus.csv", row.names = FALSE)
 ```

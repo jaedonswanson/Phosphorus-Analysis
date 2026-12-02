@@ -20,7 +20,7 @@ library(readxl)
 ## User inputs
 
 ```{r}
-plate_csv <- "Data/06262026.csv"
+plate_csv <- "Absorbance/06262026.csv"
 
 key <- "phosphorus_key.xlsx"
 

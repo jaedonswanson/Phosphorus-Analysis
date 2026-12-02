@@ -19,7 +19,7 @@ library(tidyverse)
 
 ```{r}
 # Path to your CSV file (change as needed)
-data <- read.csv("Data/06262026.csv")
+data <- read.csv("Absorbance/06262026.csv")
 
 # Which standard levels (1–7) should be flagged as problematic?
 # Example: ROWS_TO_DROP <- c(3, 5)  # drops std3 and std5

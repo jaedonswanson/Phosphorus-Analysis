@@ -5,7 +5,7 @@ This repository contains everything needed to prepate, analyze, and caluclate PO
 If only collecting water samples, they should be filtered through a 0.45 micron filter. If the samples cannot be processed the same day, freeze them.
 
 # Part 1: Setting up the experiment
-1. Read though the [procudure](SRP-Procedure.md) 
+1. Read though the [procedure](Procedures/SRP-Procedure.md) 
 
 2. Set up an Excel file to act as a key for the sample locations.
    1. If not formatted like [this key](phosphorus_key.xlsx), the code following this will break.
